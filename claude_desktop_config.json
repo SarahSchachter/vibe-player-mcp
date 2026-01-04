@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vibe-player": {
+      "command": "python",
+      "args": ["C:/Projects/mcp-vibe-player/server.py"]
+    }
+  }
+}
