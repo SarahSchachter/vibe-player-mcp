@@ -37,12 +37,12 @@ graph TD
 ## 📸 See it in Action
 
 ### 1. AI Workspace Analysis
-![Claude Analysis](images/claude_analysis.png)
-*Claude analyzing the active windows and determining the perfect **VIBE**.*
+<img src="images/claude_analysis.png" width="600" alt="Claude Analysis">
+<p><i>Claude analyzing the active windows and determining the perfect <b>VIBE</b>.</i></p>
 
 ### 2. Automated Playback
-![YouTube Playback](images/youtube_playback.png)
-*VibePlayer automatically launching the selected soundtrack on YouTube.*
+<img src="images/youtube_playback.png" width="600" alt="YouTube Playback">
+<p><i>VibePlayer automatically launching the selected soundtrack on YouTube.</i></p>
 
 ---
 
